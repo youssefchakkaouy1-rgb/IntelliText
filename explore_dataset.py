@@ -20,3 +20,14 @@ review = review_path.read_text(encoding="utf-8")
 
 print("\n===== Example Review =====")
 print(review)
+
+
+train_data = pd.read_csv("data/train_processed.csv")
+test_data = pd.read_csv("data/test_processed.csv")
+print(train_data.shape)
+print(test_data.shape)
+
+print(train_data["preprocessed_review"].isnull().sum())
+print(test_data["preprocessed_review"].isnull().sum())
+
+print(train_data["preprocessed_review"].iloc[0])

@@ -61,3 +61,5 @@ print("Negative Sentiment: ")
 print(train_df["sentiment"].value_counts() / train_df.shape[0] *100)
 
 print(train_df.iloc[0])
+
+
