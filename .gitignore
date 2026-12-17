@@ -1,0 +1,15 @@
+
+# Python Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IMDb Dataset
+data/aclImdb/
+data/aclImdb_v1.tar.gz
+
+# Generated CSV files
+data/train.csv
+data/test.csv
